@@ -1,19 +1,15 @@
-# claude-skills
+# blindspot
 
-Claude Code 用の自作スキル集（プラグインマーケットプレイス形式）。
+設計文書・実装計画の確定前に、暗黙知と未認知の仕様穴を洗い出す Claude Code 用メタ認知チェックスキル。
 
 ## インストール
 
 ```
-/plugin marketplace add Kaito-Tsuruishi/claude-skills
-/plugin install blindspot@claude-skills
+/plugin marketplace add Kaito-Tsuruishi/blindspot
+/plugin install blindspot@blindspot
 ```
 
-## スキル一覧
-
-### blindspot — 設計・計画の盲点検出
-
-設計文書・実装計画の確定前に実行するメタ認知チェック。
+## 何をするか
 
 文書に欠けている情報は「決めたのに書いていない（記録漏れ）」と「そもそも決めていない（仕様の穴）」の 2 種類が混ざっており、文書レビューだけではこの 2 つを区別できない。blindspot は次の突き合わせで両者を分離する。
 
