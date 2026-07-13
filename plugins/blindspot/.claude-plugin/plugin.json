@@ -1,0 +1,8 @@
+{
+  "name": "blindspot",
+  "description": "設計文書・実装計画の確定前に、暗黙知と未認知の仕様穴を洗い出すメタ認知チェックスキル",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kaito-Tsuruishi"
+  }
+}

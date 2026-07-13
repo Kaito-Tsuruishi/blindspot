@@ -1,0 +1,13 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "Kaito-Tsuruishi"
+  },
+  "plugins": [
+    {
+      "name": "blindspot",
+      "source": "./plugins/blindspot",
+      "description": "設計文書・実装計画の確定前に、暗黙知と未認知の仕様穴を洗い出すメタ認知チェックスキル"
+    }
+  ]
+}
