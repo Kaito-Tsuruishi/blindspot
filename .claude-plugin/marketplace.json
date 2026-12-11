@@ -1,5 +1,6 @@
 {
   "name": "blindspot",
+  "description": "blindspot プラグインを配布するマーケットプレイス",
   "owner": {
     "name": "Kaito-Tsuruishi"
   },
@@ -7,7 +8,8 @@
     {
       "name": "blindspot",
       "source": "./",
-      "description": "設計文書・実装計画の確定前に、暗黙知と未認知の仕様穴を洗い出すメタ認知チェックスキル"
+      "description": "設計文書・実装計画の盲点を洗い出す設計レビュー。文脈を持たない Haiku の初見リードをプロジェクト内の証拠で裏取りし、書き漏らし・不整合・未決定の穴に分類する",
+      "version": "0.2.0"
     }
   ]
 }

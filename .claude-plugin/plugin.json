@@ -1,8 +1,12 @@
 {
   "name": "blindspot",
-  "description": "設計文書・実装計画の確定前に、暗黙知と未認知の仕様穴を洗い出すメタ認知チェックスキル",
-  "version": "0.1.0",
+  "description": "設計文書・実装計画の盲点を洗い出す設計レビュー。文脈を持たない Haiku の初見リードをプロジェクト内の証拠で裏取りし、書き漏らし・不整合・未決定の穴に分類する",
+  "version": "0.2.0",
   "author": {
     "name": "Kaito-Tsuruishi"
-  }
+  },
+  "homepage": "https://github.com/Kaito-Tsuruishi/blindspot",
+  "repository": "https://github.com/Kaito-Tsuruishi/blindspot",
+  "license": "MIT",
+  "keywords": ["design-review", "spec", "planning", "review"]
 }
